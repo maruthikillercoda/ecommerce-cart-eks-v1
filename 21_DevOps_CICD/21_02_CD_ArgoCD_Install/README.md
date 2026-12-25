@@ -20,6 +20,7 @@ This guide walks you through installing **ArgoCD** in a production-grade EKS clu
 ---
 
 ## With and Without ArgoCD Comparison
+## what's running nobody knows - witch is operation chaos happens. 
 ![With and Without ArgoCD Comparison](../../images/21_02_02_ArgoCD.png)
 
 ---
